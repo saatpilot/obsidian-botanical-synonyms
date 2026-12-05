@@ -1,0 +1,45 @@
+/* SaatPilot Botanical Synonyms – https://www.saatpilot.de */
+.markdown-rendered span.saatpilot-taxon {
+  border-bottom: 1px dotted var(--interactive-accent);
+  cursor: pointer;
+}
+.markdown-rendered span.saatpilot-taxon:hover,
+.markdown-rendered span.saatpilot-taxon:focus-visible {
+  background-color: var(--text-highlight-bg);
+}
+.saatpilot-modal .saatpilot-accepted em,
+.saatpilot-modal .saatpilot-synonyms em {
+  font-family: var(--font-text);
+  font-style: italic;
+}
+.saatpilot-modal .saatpilot-meta,
+.saatpilot-modal .saatpilot-note {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+.saatpilot-modal .saatpilot-synonyms {
+  max-height: 40vh;
+  overflow: auto;
+  padding-left: 1.2em;
+}
+.saatpilot-modal .saatpilot-mark {
+  color: var(--interactive-accent);
+}
+.saatpilot-modal .saatpilot-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  padding: 0;
+}
+.saatpilot-modal .saatpilot-names li {
+  background: var(--background-modifier-hover);
+  border-radius: var(--radius-l);
+  padding: 2px 8px;
+}
+.saatpilot-modal .saatpilot-foot {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  font-size: var(--font-ui-small);
+}

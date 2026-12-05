@@ -1,0 +1,10 @@
+{
+  "id": "saatpilot-botanical-synonyms",
+  "name": "Botanical Synonyms",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Click scientific plant names in your notes to see the accepted name, family, synonyms (Catalogue of Life) and English common names (GBIF).",
+  "author": "SaatPilot",
+  "authorUrl": "https://www.saatpilot.de",
+  "isDesktopOnly": false
+}

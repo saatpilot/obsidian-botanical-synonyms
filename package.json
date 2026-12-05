@@ -1,0 +1,32 @@
+{
+  "name": "saatpilot-botanical-synonyms-obsidian",
+  "version": "1.0.0",
+  "description": "Obsidian plugin: botanical synonyms and English common names for scientific plant names. By SaatPilot.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "node test/run.mjs"
+  },
+  "keywords": [
+    "obsidian",
+    "botany",
+    "plants",
+    "taxonomy",
+    "synonyms"
+  ],
+  "author": "SaatPilot (https://www.saatpilot.de)",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.0.2"
+  },
+  "homepage": "https://www.saatpilot.de",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/saatpilot/obsidian-botanical-synonyms"
+  }
+}
